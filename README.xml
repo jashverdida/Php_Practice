@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!--
+<summary>
+Personal Blog/Journal CRUD Application
+</summary>
+<remarks>
+This folder contains a PHP CRUD app for managing blog posts. Each PHP file is documented with XML comments. The app uses MySQL and Bootstrap for UI.
+</remarks>
+<files>
+  <file name="db.php">Database connection</file>
+  <file name="index.php">Blog post list and preview</file>
+  <file name="create_post.php">Add new post</file>
+  <file name="edit_post.php">Edit post</file>
+  <file name="delete_post.php">Delete post</file>
+</files>
+-->
